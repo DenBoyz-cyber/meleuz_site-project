@@ -1,0 +1,25 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Админ</title><link rel="stylesheet" href="/css/admin.css"></head><body>
+<div class="admin-top"><div><h2>Админ-панель</h2></div><div><form method="post" action="/admin/logout"><button class="button">Выйти</button></form></div></div>
+<div class="admin-main">
+  <div class="admin-card">
+    <h3>Редактирование главной</h3>
+    <label>Текст главной:<textarea id="indexAbout" class="input" rows="4"></textarea></label><br>
+    <button class="button" onclick="saveContent()">Сохранить</button>
+  </div>
+  <div class="admin-card">
+    <h3>Редактирование истории</h3>
+    <label>Текст истории:<textarea id="historyContent" class="input" rows="4"></textarea></label>
+  </div>
+  <div class="admin-card">
+    <h3>Галерея</h3>
+    <input type="file" id="photoFile"><button class="button" onclick="uploadPhoto()">Загрузить</button>
+    <div id="galleryList" style="margin-top:10px"></div>
+  </div>
+  <div class="admin-card">
+    <h3>Чат / Модерация</h3>
+    <div id="chatAdmin"></div>
+  </div>
+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/js/admin.js"></script>
+</body></html>

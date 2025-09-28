@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1758960481503ykhket",
+    "user": "G",
+    "text": "123",
+    "timestamp": 1758960481503,
+    "deleted": false,
+    "ip": "::ffff:127.0.0.1"
+  },
+  {
+    "id": "1758960486608x6fofn",
+    "user": "Гость",
+    "text": "*данное сообщение было удалено модерацией*",
+    "timestamp": 1758960486608,
+    "deleted": true,
+    "ip": "::ffff:127.0.0.1",
+    "moderatedBy": "Admin"
+  },
+  {
+    "id": "1758960539215h8x3oz",
+    "user": "[ADMIN] Admin",
+    "text": "123",
+    "timestamp": 1758960539215,
+    "deleted": false,
+    "ip": "::ffff:127.0.0.1"
+  }
+]

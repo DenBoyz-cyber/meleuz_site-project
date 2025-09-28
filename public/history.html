@@ -1,0 +1,5 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>История</title><link rel="stylesheet" href="/css/styles.css"></head><body>
+<header><nav><a href="/index.html">Главная</a><a href="/history.html">История</a><a href="/culture.html">Культура</a><a href="/photo.html">Фото</a><a href="/forum.html">Форум</a></nav></header>
+<div class="container"><section class="card"><h1>История</h1><div id="history"></div></section></div>
+<footer class="footer">© 2025</footer>
+<script>fetch('/api/content').then(r=>r.json()).then(d=>{ document.getElementById('history').innerText = d.history ? (d.history.content||'') : ''; });</script></body></html>
